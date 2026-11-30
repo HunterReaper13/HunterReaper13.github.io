@@ -25,6 +25,9 @@
 				'-webkit-filter 1s ease'
 			));
 			@include padding(4em, 4em);
+			
+			// Use the CSS variable populated by main.js
+			background-image: var(--bg-image);
 			background-position: center;
 			background-repeat: no-repeat;
 			background-size: cover;
@@ -91,8 +94,10 @@
 			}
 
 			&:hover {
+				background-image: var(--bg-gif, var(--bg-image));
+
 				&:before {
-					opacity: 0;
+					opacity: 0; // Fades out the dark overlay on hover
 				}
 			}
 

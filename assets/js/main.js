@@ -137,25 +137,21 @@
 		// Tiles.
 			var $tiles = $('.tiles > article');
 
-			$tiles.each(function() {
+			$('.tiles > article').each(function() {
 
-				var $this = $(this),
-					$image = $this.find('.image'), $img = $image.find('img'),
-					$link = $this.find('.link'),
-					x;
+		var $this = $(this),
+			$image = $this.find('.image'), $img = $image.find('img');
 
-				// Image.
+		// Check if image.
+			if ($image.length > 0) {
 
-					// Set image.
-						$this.css('background-image', 'url(' + $img.attr('src') + ')');
+				// Apply background as a CSS variable
+					$this.css('--bg-image', 'url(' + $img.attr('src') + ')');
 
-					// Set position.
-						if (x = $img.data('position'))
-							$image.css('background-position', x);
+				// Hide original image.
+					//$image.hide();
 
-					// Hide original.
-						$image.hide();
-
+			}
 				// Link.
 					if ($link.length > 0) {
 

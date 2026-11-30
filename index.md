@@ -1,7 +1,7 @@
 ---
 layout: home
 title: Home
-landing-title: "Jaden (Hunter) Pollard"
+landing-title: "Hunter Pollard"
 description: null
 image: null
 author: null
